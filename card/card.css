@@ -1,0 +1,296 @@
+/* * {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f7fa;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 5% 20%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30%;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #6f7274;
+}
+
+.designation {
+    font-size: 1.2rem;
+    color: #161616;
+}
+
+div {
+    width: 100%;
+    max-width: 500px;
+    background: #a7a5a5;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #034069;
+    margin-bottom: 5%;
+}
+.contact ul {
+    list-style: none;
+
+}
+
+.contact li {
+    margin: 8% 0;
+    font-size: large;
+
+}
+
+.contact i {
+    margin-right: 10%;
+    color: #989b9c;
+}
+
+.social{
+    text-align: center;
+}
+
+.social a{
+    margin: 0% 10%;
+    color: #034069;
+    font-size: larger;
+
+}
+
+.social a:hover{
+    color: #034069;
+    transform: scale(1.2);
+}
+
+.about{
+    line-height: 1.8;
+}
+
+.qr img {
+    display: block;
+    width: 120%;
+    height: 120%;
+    margin: 0 auto;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30%;
+}
+
+.download-btn {
+    background: #0077b6;
+    color: #fff;
+    padding: 10% 20%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #005f86;
+    transform: scale(1.05);
+} */
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    /* background-color: rgb(10, 10, 10); */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.header {
+    height: 100%;
+    width: 50%;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+.header_section {
+    height: 15%;
+    width: 60%;
+    background-color: rgb(236, 241, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+}
+
+.header_section h1 {
+    font-size: 30px;
+    color: steelblue;
+}
+
+.header_section h2 {
+    color: slategray;
+    font-size: 20px;
+}
+
+.details {
+    height: 30%;
+    width: 60%;
+    background-color: steelblue;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 8px;
+
+}
+
+.img {
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    margin-left: -8px;
+    margin-top: -5px;
+}
+
+.details_section1 {
+    height: 100%;
+    width: 40%;
+    background-color: rgb(151, 163, 172);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 5px;
+
+}
+
+
+
+.details_section1 ul {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+
+}
+
+.details_section1 ul li {
+    font-size: 14px;
+    margin-left: 30px;
+    margin-top: 10px;
+    gap: 5px;
+
+}
+
+.details_section1 ul li i {
+    gap: 5px;
+}
+
+.details_section2 {
+    height: 100%;
+    width: 40%;
+    /* background-color: rgb(151, 163, 172); */
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+
+}
+
+.details_section2 a {
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    color: #0c0c0c;
+    font-size: larger;
+    gap: 5px;
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+
+.details_section2 a i {
+    margin-right: -100px;
+
+}
+
+.link1 {
+    height: 15%;
+    width: 60%;
+    background-color: rgb(236, 241, 245);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+
+}
+
+.link1 h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+
+.link1 p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+
+.link2 {
+    height: 10%;
+    width: 60%;
+    background-color: rgb(236, 241, 245);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.link2 img {
+    display: block;
+    width: 120%;
+    height: 120%;
+    /* margin: 0 auto; */
+}
+
+footer {
+    text-align: center;
+    /* margin-top: 30%; */
+}
+
+.download-btn {
+    background: #0077b6;
+    color: #fff;
+    padding: 10% 20%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #005f86;
+    transform: scale(1.05);
+}
+
+/* .link3 {
+    height: 10%;
+    width: 60%;
+    background-color: white;
+} */

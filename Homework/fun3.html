@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="main">
+        value1:<input type="text" id="value1"><br>
+        value2:<input type="text" id="value2"><br>
+        value3:<input type="text" id="value3"><br>
+        <button onclick="cal('sum')">sum</button>
+        <button onclick="cal('sub')">sub</button>
+        <button onclick="cal('mul')">mul</button>
+        <button onclick="cal('div')">div</button>
+    </div>
+
+    <script>
+        function cal() {
+            let a = document.getElementById("value1").value
+            let b = document.getElementById("value2").value
+            let c = document.getElementById("value3").value
+            let result = value1 + value2;
+
+            if (a > b) {
+                if (a > c) {
+
+                    console.log("The A is maximum Value")
+                }
+                else {
+
+                    console.log("The C is maximum Value")
+                }
+
+            }
+            else {
+                if (b > c) {
+                    console.log("The B is maximum Value")
+                }
+                else {
+                    console.log("The C is maximum Value")
+                }
+
+            }
+
+        }
+    </script>
+</body>
+
+</html>

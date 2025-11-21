@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="main">
+    value1 : <input type="text" id="value1"><br>
+    value2 : <input type="text" id="value2"><br>
+    <button onclick="calculate('sum')">sum</button>
+    <button onclick="calculate('sub')">sub</button>
+    <button onclick="calculate('mul')">mul</button>
+    <button onclick="calculate('div')">div</button>
+</div>
+
+<script>
+function calculate(operation) {
+    let v1 = Number(document.getElementById("value1").value);
+    let v2 = Number(document.getElementById("value2").value);
+    let result;
+
+    if (operation === "sum") {
+        result = v1 + v2;
+    } 
+    else if (operation === "sub") {
+        result = v1 - v2;
+    } 
+    else if (operation === "mul") {
+        result = v1 * v2;
+    } 
+    else if (operation === "div") {
+        if (v2 === 0) {
+            console.log("Cannot divide by 0");
+            return;
+        }
+        result = v1 / v2;
+    }
+
+    console.log(result);
+}
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="main">
+        <!-- <form action=""> -->
+            value1 : <input type="text" id="value1"><br>
+            value2 : <input type="text" id="value2"><br>
+            <button onclick="sum_function()">sum</button>
+            <button onclick="sub_function()">sub</button>
+            <button onclick="mut_function()">mut</button>
+            <button onclick="div_function()">div</button>
+
+        <!-- </form> -->
+    </div>
+    <script>
+        function sum_function() {
+            let value1 = (document.getElementById("value1").value);
+            let value2 = (document.getElementById("value2").value);
+            let sum = value1 + value2
+            console.log(sum);
+
+        }
+        function sub_function() {
+            let value1 = document.getElementById("value1").value
+            let value2 = document.getElementById("value2").value
+            let sub = value1 - value2
+            console.log(sub);
+
+        }
+        function mut_function() {
+            let value1 = document.getElementById("value1").value
+            let value2 = document.getElementById("value2").value
+            let mut = value1 * value2
+            console.log(mut);
+
+        }
+        function div_function() {
+            let value1 = document.getElementById("value1").value
+            let value2 = document.getElementById("value2").value
+            let div = value1 / value2
+            console.log(div);
+
+        }
+    </script>
+    <!-- <script type="module" src="fun1.js"></script> -->
+</body>
+
+</html>
