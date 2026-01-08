@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            padding: 40px 20px;
+            background-color: #1e7e8f;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 30px;
+            background: #f4f7f7;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            padding: 12px;
+            font-weight: bold;
+            color: white;
+            transition: opacity 0.3s ease;
+        }
+
+        #submit {
+            background-color: #27ae60;
+        }
+
+        #btn {
+            background-color: #2980b9;
+            display: none;
+        }
+
+        #btn1 {
+            background-color: #c0392b;
+        }
+
+        #btn2 {
+            background-color: #7f8c8d;
+
+        }
+
+        .tbl {
+            background-color: #c0392b;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        #display {
+            width: 100%;
+            max-width: 700px;
+            padding: 10px 20px;
+        }
+
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            color: #2c3e50;
+            border-radius: 5px;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <form id="formarray">
+            <label for="id">ID</label>
+            <input type="number" id="id" placeholder="Enter ID" required><br>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder=" Enter Name" required><br>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder=" Enter Email" required><br>
+
+            <!-- <button id="submit">submit</button> -->
+
+            <button class="button" id="submit">Submit</button>
+            <button class="button" id="btn2" type="reset" onclick="resetData()">Reset</button>
+            <button class="button" id="btn">Update</button>
+            <!-- <button class="button" id="btn1" onclick="deleteData()">Delete</button> -->
+        </form>
+    </div>
+    <button id="table" class="tbl">Table</button>
+
+    <div id="display">
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="text"></tbody>
+        </table>
+    </div>
+
+    <script>
+
+        a = [{ id: 1, name: "Raj", email: "raj@gamil.com" }];
+
+        button = document.getElementById("table")
+        table = document.getElementById("text")
+        formarray = document.getElementById("submit")
+        console.log(formarray)
+
+        formarray.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            let id = document.getElementById("id").value
+            let name = document.getElementById("name").value
+            let email = document.getElementById("email").value
+
+            console.log(id, name, email);
+            let user = { id, name, email };
+            a.push(user);
+            renderData();
+            console.log(a);
+
+        })
+
+        function renderData() {
+            document.getElementById("text").innerHTML = " ";
+            if (a.length) {
+                // <button class="button" id="btn" onclick="updateData()">Update</button>
+                // <!-- <button class="button" id="btn1" onclick="deleteData()">Delete</button> -->
+                for (i = 0; i < a.length; i++) {
+                    let data = a[i]
+                    console.log(data);
+                    tr = document.createElement("tr")
+                    td1 = document.createElement("td")
+                    td1.textContent = a[i].id
+                    td1.style.color = "#000"
+
+                    td2 = document.createElement("td")
+                    td2.textContent = a[i].name
+                    td2.style.color = "#000"
+
+                    td3 = document.createElement("td")
+                    td3.textContent = a[i].email
+                    td3.style.color = "#000"
+
+                    td4 = document.createElement("td")
+                    updatreBtn = document.createElement("button")
+                    updatreBtn.textContent = "Update";
+                    updatreBtn.style.color = "green"
+                    td4.appendChild(updatreBtn)
+
+                    // update button onclick
+                    updatreBtn.addEventListener("click", (e) => {
+                        e.preventDefault();
+                        console.log("click");
+
+                        console.log(data.id, data.name, data.email);
+
+                        document.getElementById("id").value = data.id;
+                        document.getElementById("name").value = data.name;
+                        document.getElementById("email").value = data.email;
+
+                        let submit = document.getElementById("submit")
+                        let reset = document.getElementById("btn2")
+                        let updateButon = document.getElementById("btn")
+
+                        submit.style.display = "none"
+                        reset.style.display = "none"
+                        updateButon.style.display = "block"
+
+                        updateButon.addEventListener("click", (e) => {
+                            e.preventDefault();
+                            let id = document.getElementById("id").value
+                            let name = document.getElementById("name").value
+                            let email = document.getElementById("email").value
+                            console.log(id,name,email);
+                            data.id = id
+                            data.name = name
+                            data.email = email
+
+                            renderData();
+                            
+                        })
+
+
+
+
+
+                    })
+
+                    td5 = document.createElement("td")
+                    deleteBtn = document.createElement("button")
+                    deleteBtn.textContent = "Delete";
+                    deleteBtn.style.color = "red";
+                    td5.appendChild(deleteBtn)
+                    deleteBtn.addEventListener("click",(e)=>{
+                        e.preventDefault();
+                        console.log("delete");
+                        
+                        a.pop(data)
+                        renderData();
+                    })
+
+
+                    tr.appendChild(td1)
+                    tr.appendChild(td2)
+                    tr.appendChild(td3)
+                    tr.appendChild(td4)
+                    tr.appendChild(td5)
+                    table.appendChild(tr)
+                }
+            }
+            else {
+                document.getElementById("text").innerHTML = "<h1> No Data Found</h1>";
+            }
+        }
+       
+
+        function deleteData() {
+            alert("Delete data...");
+        }
+
+
+        renderData()
+    </script>
+</body>
+
+</html>
